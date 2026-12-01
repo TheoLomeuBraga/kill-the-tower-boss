@@ -20,15 +20,14 @@ func on_body_entered(body:Node3D) -> void:
 		var _color : Color
 		match key_type:
 			GlobalEnums.KeyCards.RED:
-				_text += "[color=red]red[/color] "
+				_text = tr("[color=red]red[/color] keycard needed")
 				_color = Color.RED
 			GlobalEnums.KeyCards.BLUE:
-				_text += "[color=deep_sky_blue]blue[/color] "
+				_text = tr("[color=deep_sky_blue]blue[/color] keycard needed")
 				_color = Color.DEEP_SKY_BLUE
 			GlobalEnums.KeyCards.YELLOW:
-				_text += "[color=yellow]yellow[/color] "
+				_text = tr("[color=yellow]yellow[/color] keycard needed")
 				_color = Color.YELLOW
-		_text += "keycard needed"
 		
 		Player.player.hint.notfy(_text,3.0,_color)
 		return

@@ -213,6 +213,18 @@ msgstr ""
 msgid "load save"
 msgstr "carregar jogo"
 
+#: scripts/trigers/key_card_triger.gd:23
+msgid "[color=red]red[/color] keycard needed"
+msgstr "cartão de acesso [color=red]vermelho[/color] necessário"
+
+#: scripts/trigers/key_card_triger.gd:26
+msgid "[color=deep_sky_blue]blue[/color] keycard needed"
+msgstr "cartão de acesso [color=deep_sky_blue]asul[/color] necessário"
+
+#: scripts/trigers/key_card_triger.gd:29
+msgid "[color=yellow]yellow[/color] keycard needed"
+msgstr "cartão de acesso [color=yellow]amarelo[/color] necessário"
+
 msgid "Open in File Manager"
 msgstr ""
 
